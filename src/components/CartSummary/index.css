@@ -1,0 +1,45 @@
+/* CartSummary/index.css */
+
+.cart-summary-container {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  margin-top: 24px;
+}
+
+.order-total-label {
+  color: #616e7c;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.order-total-value {
+  color: #171f46;
+  font-family: Roboto;
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.cart-summary-container p {
+  color: #616e7c;
+  font-family: Roboto;
+  font-size: 16px;
+  margin-top: 0;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-family: Roboto;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  height: 40px;
+  width: 100%;
+  cursor: pointer;
+  outline: none;
+}
